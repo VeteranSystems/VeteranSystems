@@ -1,16 +1,29 @@
-## Hi there 👋
+# Building Systems That Solve Real Problems
 
-<!--
-**VeteranSystems/VeteranSystems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems Architect | 0→1 Product Builder | AI-Enabled Solutions | U.S. Army Veteran**
 
-Here are some ideas to get you started:
+I design and build practical systems that turn complex operational challenges into connected, usable solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background spans military program development, training operations, regulatory analysis, organizational improvement, and AI-enabled product development.
+
+I approach technology from the operational side first: understanding the problem, identifying dependencies, designing workflows, and building solutions that support the people who actually use them.
+
+### What I Focus On
+
+- **0→1 Product Development:** Taking ideas from problem discovery through architecture, prototypes, and functional products.
+- **Systems Architecture:** Designing interconnected workflows, data structures, business rules, and modular capabilities.
+- **AI-Enabled Development:** Using AI as a practical tool to accelerate design, implementation, testing, and iteration.
+- **Operational Transformation:** Replacing fragmented processes with efficient, scalable systems.
+- **Program Development:** Building programs, training systems, and operational frameworks from the ground up.
+
+### Selected Projects
+
+Explore my pinned repositories for examples of business platforms, nonprofit operating systems, consumer applications, and specialized workflow solutions.
+
+### My Approach
+
+Technology should solve an actual problem, not simply introduce another layer of complexity.
+
+I believe the best systems are designed around how people work, with enough flexibility to evolve as their needs change.
+
+**Connect:** LinkedIn profile available through my GitHub contact information.
