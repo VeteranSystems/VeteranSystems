@@ -18,10 +18,12 @@ I approach technology from the operational side first: understanding the problem
 
 ### Selected Projects
 
-1. **[Hudson Valley Warriors HQ](https://github.com/VeteranSystems/hvw-hq-case-study)** — Member readiness, program operations, equipment, budgets, and connected funding workflows.
-2. **[Warriors Funding Desk](https://github.com/VeteranSystems/warriors-funding-desk-case-study)** — Funding discovery, eligibility review, pursuit tracking, contributions, and allocations.
+1. **[Hudson Valley Warriors HQ](https://github.com/VeteranSystems/hvw-hq-case-study)** — I designed the operational workflows connecting member readiness and equipment needs to project funding requirements and budgets.
+2. **[Warriors Funding Desk](https://github.com/VeteranSystems/warriors-funding-desk-case-study)** — I designed the companion funding workflows for grant discovery, eligibility review, pursuit tracking, and allocation of awarded or committed support to HQ needs, projects, and programs.
 
-These documentation-only case studies describe independent, AI-assisted Base44 applications in development. They distinguish implemented behavior and mocked regression tests from live validation; application source and operational records remain private.
+**The integration I designed:** Member equipment need in HQ → project funding requirement → grant discovery and eligibility review in Funding Desk → recorded funding awards/contributions and allocations synchronized back to HQ operational budgets. The model distinguishes awarded or committed support from cash received and recalculates totals when allocations change.
+
+These documentation-only case studies describe independent, AI-assisted Base44 applications in development. Mocked regression tests and synthetic scenarios exercise the connected workflow end to end; they do not establish live production adoption, verified grant awards, fundraising results, or scale. Application source and operational records remain private.
 
 ### My Approach
 
