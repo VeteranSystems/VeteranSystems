@@ -18,7 +18,10 @@ I approach technology from the operational side first: understanding the problem
 
 ### Selected Projects
 
-Explore my pinned repositories for examples of business platforms, nonprofit operating systems, consumer applications, and specialized workflow solutions.
+1. **[Hudson Valley Warriors HQ](https://github.com/VeteranSystems/hvw-hq-case-study)** — Member readiness, program operations, equipment, budgets, and connected funding workflows.
+2. **[Warriors Funding Desk](https://github.com/VeteranSystems/warriors-funding-desk-case-study)** — Funding discovery, eligibility review, pursuit tracking, contributions, and allocations.
+
+These documentation-only case studies describe independent, AI-assisted Base44 applications in development. They distinguish implemented behavior and mocked regression tests from live validation; application source and operational records remain private.
 
 ### My Approach
 
